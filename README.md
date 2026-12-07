@@ -1,5 +1,7 @@
 ## npm-pkg-versions
 
+> **Deprecated.** Use `npm view <package> versions --json`, or fetch `https://registry.npmjs.org/<package>` yourself. This repository is archived.
+
 ### Installation
 
 | tool | command                               |
